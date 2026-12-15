@@ -1,28 +1,13 @@
-## Hi there 👋
-<div align="left">┌</div>
+<div align="left"><code>┌</code></div>
 
 <p align="center">
-<b>Daniel Wang</b><br>
-<i>Bachelor of IT @ UTS (Dec '27)</i><br>
-<i>Networking · Troubleshooting · Media &amp; human nature</i>
+<code><b>Daniel Wang</b></code><br>
+<code><i>IT @ UTS (Dec '27)</i></code><br>
+<code><i>Networking · Troubleshooting · Media &amp; human nature</i></code>
 </p>
 
 <p align="center">
-<a href="PASTE-RESUME-LINK">Resume</a> • <a href="PASTE-LINKEDIN-LINK">LinkedIn</a> • <a href="mailto:danielwangkd@gmail.com">Email</a>
-</p>
+<a href="PASTE-RESUME-LINK"><code>Resume</code></a> <code>•</code> <a href="[PASTE-LINKEDIN-LINK](https://www.linkedin.com/in/daniel-wang-9892703b4/)"><code>LinkedIn</code></a> <code>•</code> <a href="mailto:danielwangkd@gmail.com"><code>Email</code></a>
+</p> <a href="[PASTE-RESUME-LINK](https://open.spotify.com/user/k0e4qvxzihdhfhokwjblw1crn?si=ea339ef943fd4d54)"><code>Spotify</code></a>
 
-<div align="right">┘</div>
-<!--
-**avrsy/avrsy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="right"><code>┘</code></div>
