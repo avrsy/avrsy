@@ -5,9 +5,7 @@
 
 <p align="center">
 <b>Daniel</b><br>
-<br>
 <tt><i>IT @ UTS (Dec '27)</i></tt><br>
-<br>
 <tt><i>Networking · Troubleshooting · Media &amp; Human nature</i></tt>
 </p>
 
