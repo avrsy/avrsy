@@ -7,11 +7,6 @@
 </p>
 
 <p align="center">
-<code>──────────</code><br>
-<code>Sydney, AU · open to graduate roles ▸ 2028 intake</code>
-</p>
-
-<p align="center">
 <a href="PASTE-RESUME-LINK"><code>Resume</code></a> <code>•</code> <a href="PASTE-LINKEDIN-LINK"><code>LinkedIn</code></a> <code>•</code> <a href="mailto:danielwangkd@gmail.com"><code>Email</code></a> <code>•</code> <a href="PASTE-SPOTIFY-LINK"><code>Spotify</code></a>
 </p>
 
