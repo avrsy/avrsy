@@ -2,7 +2,7 @@
 <div align="left">┌</div>
 
 <p align="center">
-<tt><b>Daniel</b></tt><br>
+<b>Daniel</b><br>
 <tt><i>IT @ UTS (Dec '27)</i></tt><br>
 <tt><i>Networking · Troubleshooting · Media &amp; Human nature</i></tt>
 </p>
