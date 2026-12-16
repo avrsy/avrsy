@@ -12,7 +12,7 @@
 <br>
 
 <p align="center">
-<a href="https://drive.google.com/file/d/1IqugzPSEvWadKyV9izqUTtSs-5VKOZtM/view?usp=sharing">Resume</a>
+<a href="https://drive.google.com/file/d/1Bx3qoRxwDhC5zDVQH2h66YwE5gQ9Md8c/view?usp=sharing">Resume</a>
 &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/daniel-wang-9892703b4/">LinkedIn</a>
 &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
